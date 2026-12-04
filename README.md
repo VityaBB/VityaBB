@@ -1,10 +1,10 @@
 # Виктор Бубич
 
 Студент 4 курса БГУИР, ФКСиС, «Программная инженерия» (выпуск 2027).
-Backend-разработка: Java (Spring Boot), Python, Node.js. PostgreSQL, Docker, CI/CD.
+Backend-разработка: Python (FastAPI), Java (Spring Boot), Node.js. PostgreSQL, Docker, CI/CD.
 
-**Стек:** Java · Spring Boot · Spring Data JPA · PostgreSQL · Python · Node.js/Express ·
-Angular · React · Docker · GitHub Actions
+**Стек:** Python · FastAPI · PostgreSQL · SQL · Java · Spring Boot · Spring Data JPA ·
+Node.js/Express · Angular · React · Docker · GitHub Actions
 
 **Проекты:**
 - [Library Management System](https://github.com/VityaBB/LibraryManagementSystem) —
