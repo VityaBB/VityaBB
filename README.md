@@ -1,16 +1,17 @@
-## Hi there 👋
+# Виктор Бубич
 
-<!--
-**VityaBB/VityaBB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент 4 курса БГУИР, ФКСиС, «Программная инженерия» (выпуск 2027).
+Backend-разработка: Java (Spring Boot), Python, Node.js. PostgreSQL, Docker, CI/CD.
 
-Here are some ideas to get you started:
+**Стек:** Java · Spring Boot · Spring Data JPA · PostgreSQL · Python · Node.js/Express ·
+Angular · React · Docker · GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Проекты:**
+- [Library Management System](https://github.com/VityaBB/LibraryManagementSystem) —
+  REST API библиотеки на Spring Boot + PostgreSQL, Angular/React, Docker, CI
+- [Task Manager API](https://github.com/VityaBB/SPP_2) —
+  Node.js/Express: аутентификация, роли, rate limiting, тесты
+- [C# Test Framework](https://github.com/VityaBB/SPP_1) —
+  собственный test runner: атрибуты, assertions, запуск тестов
+
+**Контакты:** bubichviktor@gmail.com · [CV](ссылка)
