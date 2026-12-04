@@ -14,4 +14,4 @@ Angular · React · Docker · GitHub Actions
 - [C# Test Framework](https://github.com/VityaBB/SPP_1) —
   собственный test runner: атрибуты, assertions, запуск тестов
 
-**Контакты:** bubichviktor@gmail.com · [CV](ссылка)
+**Контакты:** bubichviktor@gmail.com 
