@@ -1,9 +1,9 @@
 # Viktor Bubich
 
-**Junior Backend Developer · Python / Node.js**
+**Junior Python Developer**
 Software Engineering graduate of BSUIR · Minsk, Belarus
 
-I build REST APIs and full-stack web applications. Currently going deeper into **Python backend (FastAPI)**, with hands-on experience in **Node.js / Express 5 + PostgreSQL** and **Java / Spring Boot** from university projects. Open to junior backend roles and internships.
+I build REST APIs and full-stack web applications. Currently going deeper into **Python backend (FastAPI)**, with hands-on experience in **Node.js / Express 5 + PostgreSQL** and **Java / Spring Boot** from university projects. Open to junior Python developer roles and internships.
 
 ## Tech stack
 
@@ -33,7 +33,6 @@ Educational test framework in C# / .NET: custom attributes (`[TestClass]`, `[Tes
 ## Education
 
 - **BSUIR**, Faculty of Computer Systems and Networks — Software Engineering, 2023–2027
-- Prize-winner (II degree), Republican Olympiad in Astronomy; bronze medalist, Open World Astronomy Olympiad (OWAO)
 
 ## Currently learning
 
