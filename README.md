@@ -5,7 +5,7 @@ Junior Python Developer • Backend & Applied ML
 </h3>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/viktor-bubich-412259416/">
+<a href="https://www.linkedin.com/in/viktor-bubich/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -129,7 +129,7 @@ Educational test framework in C# / .NET: custom attributes (`[TestClass]`, `[Tes
 Open to junior Python developer roles, internships, and interesting backend or ML projects. Don't hesitate to send me a message =)
 
 <p align="center">
-<a href="https://www.linkedin.com/in/viktor-bubich-412259416/">
+<a href="https://www.linkedin.com/in/viktor-bubich/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
