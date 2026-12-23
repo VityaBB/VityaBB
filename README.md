@@ -1,7 +1,7 @@
 # Viktor Bubich
 
 **Junior Backend Developer · Python / Node.js**
-4th-year Software Engineering student at BSUIR (graduating 2027) · Minsk, Belarus
+Software Engineering graduate of BSUIR · Minsk, Belarus
 
 I build REST APIs and full-stack web applications. Currently going deeper into **Python backend (FastAPI)**, with hands-on experience in **Node.js / Express 5 + PostgreSQL** and **Java / Spring Boot** from university projects. Open to junior backend roles and internships.
 
