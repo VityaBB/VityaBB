@@ -1,17 +1,46 @@
-# Виктор Бубич
+# Viktor Bubich
 
-Студент 4 курса БГУИР, ФКСиС, «Программная инженерия» (выпуск 2027).
-Backend-разработка: Python (FastAPI), Java (Spring Boot), Node.js. PostgreSQL, Docker, CI/CD.
+**Junior Backend Developer · Python / Node.js**
+4th-year Software Engineering student at BSUIR (graduating 2027) · Minsk, Belarus
 
-**Стек:** Python · FastAPI · PostgreSQL · SQL · Java · Spring Boot · Spring Data JPA ·
-Node.js/Express · Angular · React · Docker · GitHub Actions
+I build REST APIs and full-stack web applications. Currently going deeper into **Python backend (FastAPI)**, with hands-on experience in **Node.js / Express 5 + PostgreSQL** and **Java / Spring Boot** from university projects. Open to junior backend roles and internships.
 
-**Проекты:**
-- [Library Management System](https://github.com/VityaBB/LibraryManagementSystem) —
-  REST API библиотеки на Spring Boot + PostgreSQL, Angular/React, Docker, CI
-- [Task Manager API](https://github.com/VityaBB/SPP_2) —
-  Node.js/Express: аутентификация, роли, rate limiting, тесты
-- [C# Test Framework](https://github.com/VityaBB/SPP_1) —
-  собственный test runner: атрибуты, assertions, запуск тестов
+## Tech stack
 
-**Контакты:** bubichviktor@gmail.com 
+- **Languages:** Python, SQL, JavaScript / TypeScript, Java, C#
+- **Backend:** Node.js, Express 5, REST API, JWT, zod, PostgreSQL; FastAPI (learning); Spring Boot 3, Spring Data JPA
+- **Databases:** PostgreSQL, SQLite
+- **Frontend:** React 19, Vite, TanStack Query, Angular (course project)
+- **ML / Data:** NumPy, Pandas, scikit-learn, TensorFlow / Keras, Jupyter
+- **DevOps & tools:** Git, Docker, Docker Compose, GitHub Actions, Nginx, Linux, Maven
+
+## Featured projects
+
+### [library-lms](https://github.com/VityaBB/library-lms) — Library Management System
+Full-stack course project: REST API on **Node.js 22, TypeScript, Express 5, PostgreSQL** and a **React 19** SPA.
+Roles (`reader` / `admin`), catalog search and filters, physical copies and inventory, loans, renewals, overdue tracking, reservation queue, admin reports.
+**123 automated tests** (Vitest, Supertest, Testing Library, Playwright), Docker Compose, GitHub Actions CI. Load smoke: ≈600 RPS, p97.5 22–25 ms on demo data.
+
+### [mmo-labs](https://github.com/VityaBB/mmo-labs) — Machine Learning labs
+8 labs (10 notebooks) in Python: EDA and preprocessing, gradient descent / SGD and L2 regularization from scratch, binary classification (ROC-AUC 0.861), CART from scratch (matches scikit-learn), gradient boosting (F1 0.657), clustering (k-means, Ward, DBSCAN), CNN on CIFAR-10 (79.17% accuracy) and Adam / AdamW optimizers implemented in NumPy.
+
+### [SPP_2](https://github.com/VityaBB/SPP_2) — Node.js course projects
+Task Manager REST API (JWT access/refresh, roles, sessions, rate limiting, 32 tests), tic-tac-toe over a hand-written WebSocket server, and BookVerse — a GraphQL book aggregator with 13,700+ books.
+
+### [SPP_1](https://github.com/VityaBB/SPP_1) — C# test framework
+Educational test framework in C# / .NET: custom attributes (`[TestClass]`, `[TestMethod]`, `[BeforeEach]`), assertions, test runner and sample calculator tests.
+
+## Education
+
+- **BSUIR**, Faculty of Computer Systems and Networks — Software Engineering, 2023–2027
+- Prize-winner (II degree), Republican Olympiad in Astronomy; bronze medalist, Open World Astronomy Olympiad (OWAO)
+
+## Currently learning
+
+Python backend (FastAPI, Pydantic, pytest), SQL / PostgreSQL, algorithms and data structures.
+
+## Contacts
+
+- Email: bubichviktor@gmail.com
+- Telegram: [@Viktor_Bubich](https://t.me/Viktor_Bubich)
+- GitHub: [VityaBB](https://github.com/VityaBB)
