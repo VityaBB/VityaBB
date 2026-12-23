@@ -1,7 +1,7 @@
 <h1 align="center">Viktor Bubich</h1>
 
 <h3 align="center">
-Junior Python Developer • Backend & Applied ML
+Python Developer • Backend & Applied ML
 </h3>
 
 <p align="center">
@@ -30,7 +30,7 @@ Junior Python Developer • Backend & Applied ML
 
 ## 💫 About Me
 
-Junior Python Developer based in Minsk, Belarus.
+Python Developer.
 
 I build REST APIs and full-stack web applications. Currently going deeper into **Python backend (FastAPI)**, with hands-on experience in **Node.js / Express 5 + PostgreSQL** and **Java / Spring Boot** from university projects. Open to junior Python developer roles and internships.
 
