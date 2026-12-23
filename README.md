@@ -32,7 +32,7 @@ Python Developer • Backend & Applied ML
 
 Python Developer.
 
-I build REST APIs and full-stack web applications. Currently going deeper into **Python backend (FastAPI)**, with hands-on experience in **Node.js / Express 5 + PostgreSQL** and **Java / Spring Boot** from university projects. Python developer roles and internships.
+I build REST APIs and full-stack web applications. Currently going deeper into **Python backend (FastAPI)**, with hands-on experience in **Node.js / Express 5 + PostgreSQL** and **Java / Spring Boot** from university projects.
 
 My interests include:
 
