@@ -126,7 +126,7 @@ Educational test framework in C# / .NET: custom attributes (`[TestClass]`, `[Tes
 
 ## 🌍 Connect with me
 
-Open to junior Python developer roles, internships, and interesting backend or ML projects. Don't hesitate to send me a message =)
+Python developer roles, internships, and interesting backend or ML projects. Don't hesitate to send me a message =)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/viktor-bubich/">
