@@ -1,7 +1,7 @@
 # Viktor Bubich
 
 **Junior Python Developer**
-Software Engineering graduate of BSUIR · Minsk, Belarus
+Software Engineering graduate of BSUIR · Minsk, Belarus · [CV (PDF)](https://drive.google.com/file/d/1L6j9D-ctCgoNkceaoa3f-xH06YNDvsZx/view?usp=drive_link)
 
 I build REST APIs and full-stack web applications. Currently going deeper into **Python backend (FastAPI)**, with hands-on experience in **Node.js / Express 5 + PostgreSQL** and **Java / Spring Boot** from university projects. Open to junior Python developer roles and internships.
 
@@ -43,3 +43,4 @@ Python backend (FastAPI, Pydantic, pytest), SQL / PostgreSQL, algorithms and dat
 - Email: bubichviktor@gmail.com
 - Telegram: [@Viktor_Bubich](https://t.me/Viktor_Bubich)
 - GitHub: [VityaBB](https://github.com/VityaBB)
+- CV: [PDF](https://drive.google.com/file/d/1L6j9D-ctCgoNkceaoa3f-xH06YNDvsZx/view?usp=drive_link)
