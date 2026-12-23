@@ -28,7 +28,7 @@ Roles (`reader` / `admin`), catalog search and filters, physical copies and inve
 Task Manager REST API (JWT access/refresh, roles, sessions, rate limiting, 32 tests), tic-tac-toe over a hand-written WebSocket server, and BookVerse — a GraphQL book aggregator with 13,700+ books.
 
 ### [SPP_1](https://github.com/VityaBB/SPP_1) — C# test framework
-Educational test framework in C# / .NET: custom attributes (`[TestClass]`, `[TestMethod]`, `[BeforeEach]`), assertions, test runner and sample calculator tests.
+Educational test framework in C# / .NET: custom attributes (`[TestClass]`, `[TestMethod]`, `[TestCase]`, `[BeforeTest]` / `[AfterTest]`), assertions, test runner and sample calculator tests.
 
 ## Education
 
