@@ -37,12 +37,9 @@ I build REST APIs and full-stack web applications. Currently going deeper into *
 My interests include:
 
 - Python Backend & REST APIs
-- FastAPI & Pydantic
 - SQL & Database Design
 - Full-Stack Web Development
 - Applied Machine Learning
-- Automated Testing & CI/CD
-- Algorithms & Data Structures
 
 ---
 
